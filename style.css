@@ -1,0 +1,16 @@
+form{
+    width: 50%;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #898998;
+    border-radius: 10px;
+}
+body{
+    background-color: antiquewhite;
+}
+#bmiResult{
+    text-align: center;
+}
+#h1{
+    text-align: center;
+}
